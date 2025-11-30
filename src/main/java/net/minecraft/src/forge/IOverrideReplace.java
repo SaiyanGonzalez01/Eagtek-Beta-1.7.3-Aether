@@ -1,0 +1,9 @@
+package net.minecraft.src.forge;
+
+import net.minecraft.src.World;
+
+public interface IOverrideReplace {
+	boolean canReplaceBlock(World var1, int var2, int var3, int var4, int var5);
+
+	boolean getReplacedSuccess();
+}

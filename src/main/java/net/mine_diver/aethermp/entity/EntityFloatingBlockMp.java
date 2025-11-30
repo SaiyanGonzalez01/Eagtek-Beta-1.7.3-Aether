@@ -1,0 +1,15 @@
+package net.mine_diver.aethermp.entity;
+
+import net.minecraft.src.EntityFloatingBlock;
+import net.minecraft.src.World;
+
+public class EntityFloatingBlockMp extends EntityFloatingBlock {
+	public EntityFloatingBlockMp(World world, double d, double d1, double d2) {
+		super(world, d, d1, d2, 0, 0);
+	}
+
+	public void outfitWithItem(int i, int id, int meta) {
+		this.blockID = id;
+		this.metadata = meta;
+	}
+}
